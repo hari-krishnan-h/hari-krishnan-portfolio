@@ -106,13 +106,13 @@ function App() {
         <section className="intro-band" id="about">
           <div className="section-wrap intro-inner" data-reveal>
             <div className="section-kicker"><span>01</span> A LITTLE ABOUT ME</div>
-            <div className="intro-copy"><h2>Good software should feel <span>thoughtful.</span></h2><p>I enjoy bringing a product from a rough idea to a working application — shaping the interface, building the backend, and making sure the pieces fit together. I’m growing my craft in Java, Spring Boot, React, and SQL by building real projects.</p><a className="inline-link" href="https://github.com/hari-krishnan-h" target="_blank" rel="noreferrer">More about my work <ArrowUpRight size={15} /></a></div>
+            <div className="intro-copy"><h2>Good software should feel <span>thoughtful.</span></h2><p>I use Java, Spring Boot, React, and SQL to build practical full-stack applications. I’m especially interested in connecting thoughtful interfaces to reliable backend services.</p><a className="inline-link" href="https://github.com/hari-krishnan-h" target="_blank" rel="noreferrer">More about my work <ArrowUpRight size={15} /></a></div>
             <div className="intro-stamp"><span>CURIOUS</span><Sparkles size={17} /><span>ALWAYS</span></div>
           </div>
         </section>
 
         <section className="work-section section-wrap" id="work">
-          <div className="section-heading" data-reveal><div><div className="section-kicker"><span>02</span> SELECTED WORK</div><h2>Things I’ve <em>built.</em></h2></div><div className="heading-note">A few ideas, made real.<br />More in progress.</div></div>
+          <div className="section-heading" data-reveal><div><div className="section-kicker"><span>02</span> SELECTED WORK</div><h2>Things I’ve <em>built.</em></h2></div><div className="heading-note">A full-stack home-services platform.<br />From booking to review.</div></div>
           <div className="project-list">
             {projects.map((project) => <article className="project-card" key={project.number} data-reveal>
               <div className="project-visual"><div className="project-visual-grid" /><div className="project-orbit o-a" /><div className="project-orbit o-b" /><div className="project-monogram">{project.mark}</div><div className="project-status"><span className="tiny-dot" /> LIVE DEMO</div><a href={project.url} target="_blank" rel="noreferrer" className="visual-open" aria-label="Open HomeEase live demo"><ArrowUpRight /></a></div>
