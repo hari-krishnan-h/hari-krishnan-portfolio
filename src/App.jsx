@@ -54,11 +54,11 @@ function Orb() {
   }, []);
 
   return (
-    <div className="orb-stage" ref={orbRef} aria-label="Animated abstract 3D artwork">
+    <div className="orb-stage" ref={orbRef} aria-label="Portrait of Hari Krishnan in an animated orbital frame">
       <div className="orb-grid" />
       <div className="orbit orbit-one"><i /></div>
       <div className="orbit orbit-two"><i /></div>
-      <div className="orb-core"><div className="orb-shine" /><div className="orb-cut" /></div>
+      <div className="orb-core"><img className="portrait-image" src="/hari-krishnan.jpeg" alt="Hari Krishnan" /><div className="orb-shine" /></div>
       <div className="orb-label label-top"><span className="tiny-dot" /> BUILT WITH INTENT</div>
       <div className="orb-label label-bottom"><span>JAVA</span><b>×</b><span>REACT</span></div>
       <div className="orbit-cross cross-one">✳</div>
